@@ -1,0 +1,46 @@
+Note ID: N-000023
+Patient Name: Jasper Rainsford
+MRN: 19475969
+DOB: 04/03/1998
+SSN: 965-34-9863
+Phone: (227) 555-0126
+Email: jrainsford68@example.com
+Date format: MM/DD/YYYY
+Date of Service: 10/28/2025
+
+CHIEF COMPLAINT
+Follow-up of osteoarthritis
+History of Present Illness: 27-year-old man with depression, COPD, and
+high cholesterol here for follow-up. Hypertension, well controlled.
+Weight is up four pounds since the last visit, attributed to the
+holidays and less walking. Denies shortness of breath, however reports
+chest pain. Tolerating diet. Symptoms started 4 days ago. Walks the dog
+twice daily for about twenty minutes and is able to complete household
+chores.
+
+Diet reviewed in detail, including sodium intake, portion sizes, and
+late evening snacking. Not febrile today. Was evaluated at an outside
+urgent care clinic earlier this week and brings paperwork from that
+visit. Father has coronary artery disease. Denies cough. Has diabetes.
+Accompanied by spouse.
+
+PMHx: T1DM, acid reflux, and chronic kidney disease.
+
+Current Medications:
+lisinopril 10 mg daily, apixaban 5 mg BID, sertraline 50 mg daily,
+omeprazole 20 mg daily, metoprolol succinate 25 mg daily, levothyroxine
+75 mcg daily.
+  Allergies - No known drug allergies.
+
+Family History: Brother had DVT at age 59.
+
+SH -
+Lives with daughter. Retired plumber. Drinks alcohol socially. Denies
+illicit drug use. Never smoker.
+
+ASSESSMENT & PLAN
+1. High cholesterol: stable, recheck labs in 6 weeks.
+2. LBP after lifting. Recheck basic metabolic panel in two weeks.
+Follow up in 6 weeks.
+Total time spent on the date of the encounter was 35 minutes, including
+record review and counseling.

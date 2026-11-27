@@ -1,0 +1,53 @@
+Note ID: N-900003
+Patient Name: Saoirse Lindqvist
+MRN: 26491850
+DOB: 06/11/1990
+SSN: 904-61-2238
+Phone: (212) 555-0101
+Email: saoirse.lindqvist@example.com
+Date of Service: 09/08/2025
+
+Chief Complaint - migraines
+
+hpi - 35 yo F with migraines and anxiety presents for
+follow-up. Patient's mother accompanies the patient; patient has asthma.
+Denies chest pain at rest. Chest pain with exertion.
+No fever, but cough present. h/o possible TIA.
+Nonetheless, GERD remains stable. Started on a DMARD.
+Education on asthma sent to saoirse.lindqvist@example.com.
+Mother with possible breast cancer.
+Diet reviewed in detail, including sodium intake, portion sizes, and late evening
+snacking. Has questions about refills and would like prescriptions sent by mail.
+
+PAST MEDICAL HISTORY
+Migraines, anxiety disorder, asthma, remote history of DVT.
+
+PSH: C-section (2019).
+
+MEDICATIONS:
+- sumatriptan 50 mg PRN
+- sertraline 50 mg daily
+- albuterol inhaler PRN
+
+Allergies: Sulfa (hives).
+
+FAMILY HISTORY
+Mother - stroke
+Sister - epilepsy
+No colon cancer in the family.
+
+SOCIAL HISTORY
+Works as an architect. Denies tobacco use.
+
+REVIEW OF SYSTEMS
+Constitutional: no weight loss.
+Respiratory: no SOB.
+
+PE: Vitals: BP 118/74, HR 68. Neuro: no focal deficits.
+Not febrile today.
+
+  A/P: Migraine without aura, improved on sumatriptan.
+1. Asthma, well controlled. No change in anxiety.
+2. Possible UTI, urinalysis ordered.
+Return precautions reviewed. Total time spent on the date of the encounter was
+35 minutes, including record review and counseling.

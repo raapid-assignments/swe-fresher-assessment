@@ -1,0 +1,46 @@
+Note ID: N-000001
+Patient Name: Maribel Jessop
+MRN: 16808046
+DOB: 29/06/1987
+SSN: 983-52-9374
+Phone: 940.555.0147
+Email: maribel.jessop@example.com
+Date format: DD/MM/YYYY
+Date of Service: 22/01/2026
+
+Chief Complaint: Medication refill
+HPI:
+38-year-old woman with epilepsy, heart failure, and T1DM here for
+follow-up. Denies chest pain, although asthma remains poorly controlled.
+GERD on omeprazole. MI has been ruled out. Sleep has been fragmented,
+averaging five to six hours per night, with occasional daytime fatigue.
+Weight is up four pounds since the last visit, attributed to the holidays
+and less walking. Accompanied by spouse. Last seen in clinic 5 weeks ago.
+Walks the dog twice daily for about twenty minutes and is able to complete
+household chores. Has questions about refills and would like all
+prescriptions sent to the mail order pharmacy. Appetite is normal, with no
+recent changes in taste or swallowing. Known type 2
+diabetes on metformin. Patient denies
+cough. Denies chest discomfort, fever, or SOB. Has been keeping a written
+log of home readings, which was reviewed together during the visit today.
+
+Current Medications:
+sumatriptan 50 mg PRN, furosemide 40 mg daily, gabapentin 300 mg TID,
+metformin 500 mg BID, losartan 50 mg daily, levothyroxine 75 mcg daily.
+
+FH - Father with colon cancer and CVA.
+
+Exam: Vitals: BP 135/99, HR 74, RR 19, T 101.0 F, SpO2 89% on room air.
+General: well-appearing, conversant, and cooperative with the examination.
+HEENT: normocephalic, atraumatic. Abdomen: soft, nontender, nondistended,
+normal bowel sounds, no organomegaly. Extremities: 2+ pitting edema
+bilaterally. Neuro: alert and oriented x3, no focal deficits. Skin: warm
+and dry. 
+
+Impression and Plan:
+1. Nonetheless, COPD remains stable.
+2. As noted in HPI: stable CKD. Recheck basic metabolic panel in two weeks.
+3. Type 2 diabetes: stable, recheck labs in 5 weeks.
+Patient was given written instructions and a printed medication list
+before leaving the clinic today. Total time spent on the date of the
+encounter was 35 minutes, including record review and counseling.

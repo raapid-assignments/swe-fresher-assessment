@@ -1,0 +1,68 @@
+Note ID: N-000004
+Patient Name: Delphine W. Jessop
+MRN: 65994501
+DOB: 12/27/1934
+SSN: 934-66-2438
+Phone: 425-555-0136
+Email: delphine.jessop@example.com
+Date of Service: 08/29/2026
+
+Outpatient follow-up visit.
+
+HISTORY OF PRESENT ILLNESS	
+91 yo F with CHF and hypertension presents with chest pain. Tolerating
+diet. Prior stroke. Has been keeping a written log of home readings,
+which was reviewed together during the visit today.
+
+Checks home blood sugars daily. Denies SOB; reports chest discomfort.
+DENIES FEVER. Was evaluated at an outside urgent care clinic earlier
+this week and brings paperwork from that visit. Negative for PNA and
+sepsis. Weight is up four pounds since the last visit, attributed to
+the holidays and less walking. Workup negative for appendicitis. Father
+has CAD. Walks the dog twice daily for about twenty minutes and is able
+to complete household chores. Has questions about refills and would
+like all prescriptions sent to the mail order pharmacy. Diabetic diet
+reviewed.
+
+PMHx
+- Hyperlipidemia
+- Major depressive disorder
+- A fib
+- s/p DVT (2019)
+
+Past Surgical History:	
+Hernia repair (1997).
+
+Medications: gabapentin 300 mg TID, albuterol inhaler PRN, insulin
+glargine 20 units nightly, losartan 50 mg daily.  
+
+
+Family History: Sister - depression.
+
+SH:
+Lives with daughter. Retired nurse. Denies illicit drug use. Denies
+tobacco use.
+
+Review of Systems:
+Constitutional: no weight loss.
+Respiratory: positive for cough.
+Cardiovascular: negative.
+GI: no nausea or vomiting.
+GU: no dysuria.
+
+Physical Exam: Vitals: BP 140/79, HR 69, RR 19, T 100.2 F, SpO2 90% on room air.
+General: alert, in no acute distress, sitting comfortably in the exam
+chair. HEENT: normocephalic, atraumatic. Lungs: clear to auscultation
+bilaterally. Heart: irregularly irregular rhythm. Abdomen: soft,
+nontender, nondistended, normal bowel sounds, no organomegaly.
+Extremities: 2+ pitting edema bilaterally. Neuro: alert and oriented
+x3, no focal deficits. Skin: warm and dry.
+ASSESSMENT & PLAN
+Labs reviewed: Na 142, K 4.3, BUN 36, Cr 1.7, glucose 114, Hgb 14.0.
+1. gastro-esophageal reflux disease (on PPI). Continue current dose and
+reassess at next visit.
+2. Anxiety - continue current regimen. Recheck basic metabolic panel in
+two weeks.
+Medication reconciliation completed.
+Plan discussed with the patient, who agrees with the approach and
+verbalized understanding of next steps.

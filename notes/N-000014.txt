@@ -1,0 +1,62 @@
+Note ID: N-000014
+Patient Name: Horatio U. Marchetti
+MRN: 14747916
+DOB: 09/20/2000
+SSN: 940-64-0743
+Phone: 788.555.0157
+Email: hmarchetti31@example.com
+Date format: MM/DD/YYYY
+Date of Service: 02/03/2025
+
+CC: Shortness of breath
+
+hpi - 24 yo M here for routine follow-up of anaemia. No complaints except
+fever at night.
+
+Identity verified with SSN 940640743 and DOB 09/20/2000; underactive
+thyroid reviewed. Diet reviewed in detail, including sodium intake,
+portion sizes, and late evening snacking. Denies cough, however reports
+shortness of breath. Notes reduced exercise tolerance compared with last
+year and now stops to rest after one flight of stairs. Last seen in
+clinic 2 weeks ago. Has questions about refills and would like all
+prescriptions sent to the mail order pharmacy. Reports intermittent
+symptoms over the past several weeks, worse in the evenings and partially
+relieved by rest. Appetite is normal, with no recent changes in taste or
+swallowing.
+
+PMH
+COPD and OA. Pt w/ HTN, HLD, T2DM.
+
+PSH: Hernia repair (2006).
+Current Medications: amlodipine 5 mg daily, ferrous sulfate 325 mg daily,
+apixaban 5 mg BID, tiotropium inhaler daily, losartan 50 mg daily,
+sertraline 50 mg daily, levothyroxine 75 mcg daily.  
+ALLERGIES:
+Penicillin (rash).
+
+Social Hx: Lives with spouse. Denies illicit drug use. Retired
+pharmacist. Former tobacco use, quit 1999.
+
+  Review of Systems: Constitutional: no weight loss.
+Cardiovascular: negative.
+GI: no nausea or vomiting.	
+GU: no dysuria.
+Skin: no rash.
+All other systems reviewed and negative.
+
+
+Physical Exam: Vitals: BP 112/61, HR 84, RR 18, T 101.2 F, SpO2 93% on room air.
+General: well-appearing, conversant, and cooperative with the
+examination. Lungs: clear to auscultation bilaterally. Extremities: no
+edema. Neuro: alert and oriented x3, no focal deficits. Skin: warm and
+dry. Febrile to 101.2 F overnight.
+
+Assessment/Plan:
+1. Status post myocardial infarction (2001). Discussed risks and benefits
+of treatment options.	
+2. Depression - counseled on diet and exercise. Order placed for repeat
+imaging in six weeks.
+Follow up in 5 weeks.
+Total time spent on the date of the encounter was 35 minutes, including
+record review and counseling.  
+Plan: f/u CAD

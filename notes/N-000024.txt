@@ -1,0 +1,70 @@
+Note ID: N-000024
+Patient Name: Corinne Q. Varnell
+MRN: 85099549
+DOB: 05/03/1998
+SSN: 990-51-0686
+Phone: (915) 555-0114
+Email: corinne.varnell@example.com
+Date format: MM/DD/YYYY
+Date of Service: 10/03/2026
+
+HISTORY OF PRESENT ILLNESS:
+28 yo F here for routine follow-up of anemia. Has been keeping a
+written log of home readings, which was reviewed together during
+the visit today. Tolerating diet. Diet reviewed in detail,
+including sodium intake, portion sizes, and late evening snacking.
+Accompanied by spouse. Patient denies
+cough. Stage 3 chronic kidney
+disease. Was evaluated at an outside urgent care clinic earlier
+this week and brings paperwork from that visit. Notes reduced
+exercise tolerance compared with last year and now stops to rest
+after one flight of stairs. Weight is up four pounds since the last
+visit, attributed to the holidays and less walking. Suspected
+stroke. Appetite is normal, with no recent changes in taste or
+swallowing. Walks the dog twice daily for about twenty minutes and
+is able to complete household chores. Checks home blood sugars
+daily.
+
+Past Medical History:
+- Underactive thyroid
+- Coronary artery disease
+- Iron deficiency anemia
+- COPD; asthma.
+
+Allergies: Penicillin (rash).
+
+FAMILY HISTORY
+Paternal uncle with colon cancer.
+Diabetes in both parents.
+
+SH:
+Lives alone. Works as a carpenter. Former tobacco use, quit 2010.
+Retired bus driver.
+
+ROS: Constitutional: denies fever.
+Respiratory: no cough, no SOB.
+Cardiovascular: negative.
+GI: no nausea or vomiting.
+GU: no dysuria.
+
+PHYSICAL EXAMINATION:
+Vitals: BP 117/69, HR 90, RR 17, T 97.0 F, SpO2 88% on room air.
+General: alert, in no acute distress, sitting comfortably in the exam chair.
+Lungs: clear to auscultation bilaterally.
+Abdomen: soft, nontender, nondistended, normal bowel sounds, no organomegaly.
+Extremities: 2+ pitting edema bilaterally.  
+Neuro: alert and oriented x3, no focal deficits.
+Skin: warm and dry.
+
+Assessment:
+Labs reviewed: Na 139, K 5.1, BUN 28, Cr 1.4, glucose 205, Hgb 13.8.
+1. Afib: stable, recheck labs in 6 weeks.
+2. Acid reflux - continue current regimen. Will coordinate with
+primary care for follow-up.
+3. Lower extremities free of deep vein thrombosis on duplex.
+Continue current dose and reassess at next visit.
+Medication reconciliation completed.
+Total time spent on the date of the encounter was 35 minutes,
+including record review and counseling. Patient was given written
+instructions and a printed medication list before leaving the
+clinic today.

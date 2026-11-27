@@ -1,0 +1,51 @@
+Note ID: N-000013
+Patient Name: Henrietta Farrant
+MRN: 34346479
+DOB: 07/03/1931
+SSN: 990-97-3592
+Phone: (283) 555-0102
+Email: henrietta.farrant@example.com
+Date format: MM/DD/YYYY
+Date of Service: 09/05/2026
+
+Chief Complaint:
+Shortness of breath
+
+  Hx of Present Illness: 95 yo F here for a scheduled visit. Former tobacco
+use, quit 2009. Reports intermittent symptoms over the past several weeks,
+worse in the evenings and partially relieved by rest. Hyperlipidemia noted on
+prior visits. Negative for MI apart from known anxiety disorder. Has been
+keeping a written log of home readings, which was reviewed together during the
+visit today. Diet reviewed in detail, including sodium intake, portion sizes,
+and late evening snacking. Notes reduced exercise tolerance compared with last
+year and now stops to rest after one flight of stairs. Was evaluated at an
+outside urgent care clinic earlier this week and brings paperwork from that
+visit. AKI has been ruled out. FARRANT seen on 09/05/2026 for DJD follow-up.
+Type 1 diabetes mellitus on insulin pump. Appetite is normal, with no recent
+changes in taste or swallowing. Symptoms started 4 days ago.
+
+Past Surgical History:
+Right knee arthroscopy (1999).
+Hernia repair (2012).
+
+
+MEDICATIONS: aspirin 81 mg daily, albuterol inhaler PRN, insulin glargine 20
+units nightly, omeprazole 20 mg daily.
+Drug Allergies: Codeine (nausea).
+
+Exam
+Vitals: BP 130/94, HR 110, RR 20, T 98.0 F, SpO2 99% on room air.
+General: well-appearing, conversant, and cooperative with the examination.
+HEENT: normocephalic, atraumatic. Lungs: scattered wheezes. Heart: regular
+rate and rhythm, no murmurs. Abdomen: soft, nontender, nondistended, normal
+bowel sounds, no organomegaly. Neuro: alert and oriented x3, no focal
+deficits. Skin: warm and dry.
+
+
+Impression and Plan:
+1. Type 2 diabetes: stable, recheck labs in 5 weeks. Discussed risks and
+benefits of treatment options.
+2. Hx: (COPD). Recheck basic metabolic panel in two weeks.
+3. Ms. Farrant reports obesity is stable.
+4. ?PNA on CXR. Recheck basic metabolic panel in two weeks.
+Plan: f/u heart failure

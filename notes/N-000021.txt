@@ -1,0 +1,57 @@
+Note ID: N-000021
+Patient Name: Annika Oakhurst
+MRN: 22888643
+DOB: 11/02/1979
+SSN: 989-02-8720
+Phone: 958-555-0183
+Email: aoakhurst68@example.com
+Date format: MM/DD/YYYY
+Date of Service: 05/29/2025
+
+Chief Complaint: Medication refill
+hpi - Patient is a 45 yo F with DJD presenting with shortness of
+breath for 3 days. Was evaluated at an outside urgent care clinic
+earlier this week and brings paperwork from that visit. Notes reduced
+exercise tolerance compared with last year and now stops to rest
+after one flight of stairs. PNEUMONIA IN RLL. Has been keeping a
+written log of home readings, which was reviewed together during the
+visit today. Symptoms started 6 days ago. No increase in sleep apnea
+symptoms. Reports intermittent symptoms over the past several weeks,
+worse in the evenings and partially relieved by rest. Home BP
+readings in the 130s.
+
+Weight is up four pounds since the last visit, attributed to the
+holidays and less walking. Accompanied by spouse.
+PMH: OA and coronary artery disease. Acute renal failure on admission.
+
+Medications: metoprolol succinate 25 mg daily, insulin glargine 20
+units nightly, lisinopril 10 mg daily, tiotropium inhaler daily,
+ferrous sulfate 325 mg daily, gabapentin 300 mg TID.
+FH: Maternal grandmother with colon cancer.
+Mother - COPD
+
+Social Hx:
+Lives alone. Denies tobacco use. Retired chef.
+ROS:
+Cardiovascular: negative.
+GI: no nausea or vomiting.
+Skin: no rash.
+All other systems reviewed and negative.
+
+Exam: Vitals: BP 127/60, HR 79, RR 18, T 99.9 F, SpO2 89% on room air.
+General: alert, in no acute distress, sitting comfortably in the exam chair.
+Abdomen: soft, nontender, nondistended, normal bowel sounds, no organomegaly.
+Extremities: no edema. 
+Neuro: alert and oriented x3, no focal deficits.  
+Skin: warm and dry.
+
+Assessment/Plan:
+1. Long-standing obstructive sleep
+apnea.
+2. See ROS: SOB reviewed.	
+3. Anemia: stable, recheck labs in 3 weeks. Patient education
+provided and questions answered.
+Return precautions reviewed.
+Patient was given written instructions and a printed medication list
+before leaving the clinic today. Plan discussed with the patient, who
+agrees with the approach and verbalized understanding of next steps.

@@ -1,0 +1,56 @@
+Note ID: N-000020
+Patient Name: Thomasina M. Quarles
+MRN: 62834584
+DOB: 04/16/1997
+SSN: 969-33-2236
+Phone: 758-555-0149
+Email: thomasina.quarles@example.com
+Date format: MM/DD/YYYY
+Date of Service: 06/02/2025
+
+Reason for Visit: Medication refill
+
+
+hpi -
+28 yo F with hypertension and diabetes presents with chest discomfort.
+Former tobacco use, quit 2018. QUARLES seen on 06/02/2025 for IDA
+follow-up. Not febrile today. Diet reviewed in detail, including sodium
+intake, portion sizes, and late evening snacking. Sleep has been
+fragmented, averaging five to six hours per night, with occasional daytime
+fatigue. Was evaluated at an outside urgent care clinic earlier this week
+and brings paperwork from that visit. Denies SOB, however reports chest
+pain. Weight is up four pounds since the last visit, attributed to the
+holidays and less walking. TIA cannot be excluded. Symptoms started 5 days
+ago. Notes reduced exercise tolerance compared with last year and now stops
+to rest after one flight of stairs. Last seen in clinic 5 weeks ago. Has
+been keeping a written log of home readings, which was reviewed together
+during the visit today. Checks home blood sugars daily.	
+Surgical History:
+Tonsillectomy as a child.
+
+ALLERGIES:
+Codeine (nausea).
+
+Family Hx: No breast carcinoma in the family.
+
+SOCIAL HISTORY:
+Lives with daughter. Works as a teacher. Never smoker. Denies illicit drug
+use.
+
+Review of Systems - Constitutional: denies fever.
+Cardiovascular: negative.
+GI: no nausea or vomiting.
+
+ASSESSMENT & PLAN:
+Labs reviewed: Na 139, K 4.6, BUN 15, Cr 1.5, glucose 143, Hgb 10.6.
+1. Call back at 758.555.0149 regarding obesity labs. Order placed for
+repeat imaging in six weeks.
+2. Stable CHF. Order placed for repeat imaging in six weeks.
+3. Atrial fibrillation - counseled on diet and exercise. Discussed risks
+and benefits of treatment options.
+4. See ROS: chest discomfort reviewed. Continue current dose and reassess
+at next visit.
+5. Pt w/ HTN, HLD, DM2.
+Medication reconciliation completed.
+Patient was given written instructions and a printed medication list before
+leaving the clinic today.

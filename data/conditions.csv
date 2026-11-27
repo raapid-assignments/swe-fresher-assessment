@@ -1,0 +1,41 @@
+condition,icd10,synonyms
+Type 2 diabetes mellitus,E119,type 2 diabetes mellitus|type 2 diabetes|T2DM|DM2|DM type 2|diabetes mellitus|diabetes|DM
+Type 1 diabetes mellitus,E10.9,type 1 diabetes mellitus|type 1 diabetes|T1DM|DM1|DM type 1
+Essential hypertension,I10,hypertension|HTN|high blood pressure
+Heart failure,I509,congestive heart failure|heart failure|CHF
+Atrial fibrillation,I48.91,atrial fibrillation|afib|a-fib|a fib
+Coronary artery disease,I2510,coronary artery disease|coronary disease|CAD
+Myocardial infarction,I21.9,myocardial infarction|heart attack|MI
+Hyperlipidemia,E785,hyperlipidemia|dyslipidemia|high cholesterol|HLD
+Chronic obstructive pulmonary disease,J449,chronic obstructive pulmonary disease|COPD
+Asthma,J45.909,asthma|reactive airway disease
+Pneumonia,J18.9,pneumonia|PNA
+Chronic kidney disease,N189,chronic kidney disease|CKD
+Acute kidney injury,N17.9,acute kidney injury|acute renal failure|AKI
+Urinary tract infection,N39.0,urinary tract infection|UTI
+Major depressive disorder,F32.9,major depressive disorder|MDD
+Depression,F32A,depression
+Anxiety disorder,F41.9,anxiety disorder|anxiety
+Hypothyroidism,E03.9,hypothyroidism|underactive thyroid
+Obesity,E66.9,obesity|obese
+Gastroesophageal reflux disease,K219,gastroesophageal reflux disease|gastro-esophageal reflux disease|acid reflux|GERD
+Osteoarthritis,M19.90,osteoarthritis|degenerative joint disease|DJD|OA
+Low back pain,M5450,low back pain|LBP
+Migraine,G43.909,migraine|migraines
+Epilepsy,G40.909,epilepsy|seizure disorder
+Stroke,I639,cerebral infarction|stroke|CVA
+Transient ischemic attack,G45.9,transient ischemic attack|TIA
+Deep vein thrombosis,I82.409,deep vein thrombosis|deep venous thrombosis|DVT
+Pulmonary embolism,I26.99,pulmonary embolism|pulmonary embolus
+Anemia,D649,anemia|anaemia
+Iron deficiency anemia,D50.9,iron deficiency anemia|iron deficiency anaemia|IDA
+Sepsis,A41.9,sepsis|septicemia
+Fever,R509,fever|febrile|pyrexia
+Chest pain,R07.9,chest pain|chest discomfort
+Shortness of breath,R06.02,shortness of breath|short of breath|SOB
+Cough,R05.9,cough
+Obstructive sleep apnea,G4733,obstructive sleep apnea|sleep apnea|OSA
+Nicotine dependence,F17210,nicotine dependence|tobacco use
+Breast cancer,C50.919,breast cancer|breast carcinoma
+Colon cancer,C189,colon cancer|colon carcinoma
+Appendicitis,K37,appendicitis

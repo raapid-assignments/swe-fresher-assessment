@@ -1,0 +1,64 @@
+Note ID: N-000003
+Patient Name: Wendell Farrant
+MRN: 65082281
+DOB: 03/27/1947
+SSN: 967-79-2708
+Phone: 466.555.0150
+Email: wendell.farrant@example.com
+Date format: MM/DD/YYYY
+Date of Service: 05/08/2025
+
+CHIEF COMPLAINT
+Chest pain x 3 days
+
+History of Present Illness:
+78 yo M here for a scheduled visit. A sister was recently diagnosed
+with breast carcinoma. Walks the dog twice daily for about twenty
+minutes and is able to complete household chores. Denies SOB,
+however reports cough. Medication list reconciled with the pharmacy
+record, with no missed doses reported over the past month.
+
+Home BP readings in the 130s. History of colon carcinoma, in
+remission. Was evaluated at an outside urgent care clinic earlier
+this week and brings paperwork from that visit. Sleep has been
+fragmented, averaging five to six hours per night, with occasional
+daytime fatigue. Appetite is normal, with no recent changes in
+taste or swallowing. Accompanied by spouse. Sleeping well. Reports
+intermittent symptoms over the past several weeks, worse in the
+evenings and partially relieved by rest. Weight is up four pounds
+since the last visit, attributed to the holidays and less walking.
+Possible pneumonia on admission. Pneumonia ruled out.
+
+Meds: furosemide 40 mg daily, losartan 50 mg daily, metformin 500
+mg BID, omeprazole 20 mg daily.
+
+  ALLERGIES
+Penicillin (rash).
+
+Family Hx: Noncontributory. 
+Social Hx: Lives with daughter. Drinks alcohol socially. Denies
+tobacco use. Retired librarian. Works as a bus driver.
+
+ROS: Constitutional: no weight loss.
+Cardiovascular: negative.
+GI: no nausea or vomiting.
+GU: no dysuria.
+Skin: no rash.
+
+PHYSICAL EXAMINATION:
+Vitals: BP 103/85, HR 108, RR 16, T 99.7 F, SpO2 94% on room air.
+General: alert, in no acute distress, sitting comfortably in the
+exam chair. HEENT: normocephalic, atraumatic. Lungs: crackles at
+bases. Heart: irregularly irregular rhythm. Abdomen: soft,
+nontender, nondistended, normal bowel sounds, no organomegaly.
+Neuro: alert and oriented x3, no focal deficits. Skin: warm and dry.
+
+Assessment and Plan
+Labs reviewed: Na 139, K 5.2, BUN 23, Cr 1.6, glucose 212, Hgb 15.3.
+1. Recent deep vein
+thrombosis on apixaban. Recheck basic metabolic panel in two weeks.
+2. CHF - continue current regimen. Discussed risks and benefits of
+treatment options.
+Follow up in 6 weeks.
+Patient was given written instructions and a printed medication
+list before leaving the clinic today.

@@ -1,0 +1,54 @@
+Note ID: N-900002
+Patient Name: Thaddeus Okonkwo
+MRN: 50827316
+DOB: 11/02/1949
+SSN: 978-03-5521
+Phone: 646-555-0189
+Email: tokonkwo17@example.com
+Date format: MM/DD/YYYY
+Date of Service: 03/04/2026
+
+CC: cough and fever
+
+HISTORY OF PRESENT ILLNESS
+76 yo M with COPD and chronic kidney
+disease presents with 4 days of productive cough.
+Febrile to 101.4 F at home. No chest pain but has SOB
+on exertion. ?PNA per urgent care.
+Mr. Okonkwo (MRN 50827316) was seen on 03/04/2026; HTN reviewed.
+Brother with DVT, screen for thrombophilia.
+Iron deficiency anemia on ferrous sulfate.
+Was evaluated at an outside urgent care clinic earlier this week and brings paperwork
+from that visit. Sleep has been fragmented, averaging five to six hours per night.
+
+Medical History:
+- COPD
+- s/p CVA (2019)
+- htn
+- URINARY TRACT INFECTION 2023, resolved
+
+Surgical History: Right knee arthroscopy (2004).
+
+Meds: tiotropium inhaler daily, albuterol PRN, lisinopril 10 mg daily.
+
+ALLERGIES
+Penicillin (rash).
+
+FHx: Mother: breast cancer. Diabetes in both parents.
+
+SH: Current tobacco use, 1 ppd. Lives alone.
+
+ROS: Respiratory: positive for cough. Cardiovascular: denies chest pain.
+
+PHYSICAL EXAMINATION
+Vitals: BP 132/78, HR 104, RR 22, T 101.2 F, SpO2 91% on room air.
+Lungs: crackles at right base.
+
+Assessment:
+1. Pneumonia? CXR pending.
+2. COPD exacerbation, no pulmonary embolism.
+3. Possible gram negative sepsis.
+Plan:
+Start antibiotics and nebulizers. Recheck BMP. Patient was given written instructions
+and a printed medication list before leaving the clinic today.
+f/u HTN

@@ -1,0 +1,53 @@
+Note ID: N-000002
+Patient Name: Thaddeus Dunmore
+MRN: 28152845
+DOB: 09/14/1970
+SSN: 990-26-0488
+Phone: 613-555-0149
+Email: thaddeus.dunmore@example.com
+Date format: MM/DD/YYYY
+Date of Service: 06/28/2026
+
+CC: Follow-up of heart failure
+
+hpi - 55 yo M with GERD and MDD presents with SOB. Thaddeus Dunmore
+(MRN 28152845) seen today for hyperlipidemia. No complaints except
+chest discomfort at night. Has been keeping a written log of home
+readings, which was reviewed together during the visit today. Sleep has
+been fragmented, averaging five to six hours per night, with occasional
+daytime fatigue.
+
+Father s/p heart attack. Home BP readings in the 130s. Checks home
+blood sugars daily. Notes reduced exercise tolerance compared with last
+year and now stops to rest after one flight of stairs. Reports
+intermittent symptoms over the past several weeks, worse in the
+evenings and partially relieved by rest.
+
+  PMH -
+Seizure disorder and asthma. MDD on sertraline.
+
+FHx - Mother - CAD
+Negative for breast carcinoma.
+REVIEW OF SYSTEMS:
+Constitutional: denies fever. Respiratory: positive for cough. GU: no
+dysuria. All other systems reviewed and negative.
+
+PE: Vitals: BP 113/78, HR 111, RR 14, T 98.5 F, SpO2 88% on room air.
+General: well-appearing, conversant, and cooperative with the examination.
+HEENT: normocephalic, atraumatic.
+Lungs: crackles at bases.
+Heart: regular rate and rhythm, no murmurs.
+Abdomen: soft, nontender, nondistended, normal bowel sounds, no organomegaly.
+Extremities: 2+ pitting edema bilaterally.
+Neuro: alert and oriented x3, no focal deficits.
+Skin: warm and dry.
+
+Assessment:
+Labs reviewed: Na 136, K 4.3, BUN 34, Cr 0.9, glucose 104, Hgb 11.7.
+1. Anaemia - counseled on diet and exercise. Will coordinate with
+primary care for follow-up.
+2. Status post acute renal failure (2022). Will coordinate with primary
+care for follow-up.
+3. Obesity - continue current regimen. Recheck basic metabolic panel in
+two weeks.
+Return precautions reviewed.	

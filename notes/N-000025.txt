@@ -1,0 +1,48 @@
+Note ID: N-000025
+Patient Name: Imogen P. Lockyer
+MRN: 99083498
+DOB: 08/05/2001
+SSN: 908-84-3331
+Phone: (216) 555-0101
+Email: ilockyer52@example.com
+Date format: MM/DD/YYYY
+Date of Service: 02/26/2025
+
+CC - Cough x 3 days
+
+Hx of Present Illness: 23 yo F here for routine follow-up of
+hypertension. Sleeping well. Identity verified with SSN 908 84 3331
+and DOB 8/5/2001; IDA reviewed. Type 2 diabetes mellitus, diet
+controlled. GERD on omeprazole. No family history of breast
+carcinoma. Has been keeping a written log of home readings, which was
+reviewed together during the visit today. Tolerating diet. Has
+questions about refills and would like all prescriptions sent to the
+mail order pharmacy. Denies shortness of breath, chest pain, or
+fever. Status post acute renal failure (2019). Reports intermittent
+symptoms over the past several weeks, worse in the evenings and
+partially relieved by rest. Notes reduced exercise tolerance compared
+with last year and now stops to rest after one flight of stairs.
+
+PSHx
+Tonsillectomy as a child.
+Appendectomy (2000).
+
+Meds
+tiotropium inhaler daily, sertraline 50 mg daily, amlodipine 5 mg
+daily, furosemide 40 mg daily, levothyroxine 75 mcg daily,
+atorvastatin 40 mg nightly, lisinopril 10 mg daily.
+
+Social Hx -
+Lives with spouse. Never smoker. Retired chef. Drinks alcohol
+socially.
+
+Impression and Plan:
+Labs reviewed: Na 135, K 3.5, BUN 38, Cr 1.9, glucose 188, Hgb 12.2.
+1. ?PNA on CXR. Continue current dose and reassess at next visit.
+2. Iron deficiency anemia: stable, recheck labs in 4 weeks. Recheck
+basic metabolic panel in two weeks.
+Follow up in 3 weeks.
+Total time spent on the date of the encounter was 35 minutes,
+including record review and counseling. Plan discussed with the
+patient, who agrees with the approach and verbalized understanding of
+next steps.

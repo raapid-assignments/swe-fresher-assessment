@@ -1,0 +1,58 @@
+Note ID: N-000019
+Patient Name: Xavier Hollis
+MRN: 49581169
+DOB: 05/06/1967
+SSN: 986-95-1372
+Phone: 951-555-0157
+Email: xavier.hollis@example.com
+Date format: MM/DD/YYYY
+Date of Service: 02/17/2025
+
+Outpatient follow-up visit.
+
+CHIEF COMPLAINT: Annual physical
+
+History of Present Illness:
+57 yo M with CHF and anaemia presents with SOB. Medication list
+reconciled with the pharmacy record, with no missed doses reported
+over the past month. Sleeping well. No chest discomfort, but fever
+present. Sleep has been fragmented, averaging five to six hours per
+night, with occasional daytime fatigue. Pt w/ HTN, HLD, T2DM. h/o
+MI. r/o MI today. Has been keeping a written log of home readings,
+which was reviewed together during the visit today. Appetite is
+normal, with no recent changes in taste or swallowing. Reports good
+adherence to medications. Cannot rule out acute kidney injury.
+Checks home blood sugars daily. Has questions about refills and
+would like all prescriptions sent to the mail order pharmacy.
+
+Medical History:
+Type 2 diabetes and afib. gastro-esophageal reflux disease (on
+PPI). Chronic obstructive pulmonary disease, GOLD 2.
+
+MEDICATIONS: omeprazole 20 mg daily, metformin 500 mg BID, ferrous
+sulfate 325 mg daily.
+
+Drug Allergies
+Codeine (nausea).
+
+ROS:
+Respiratory: positive for cough.
+GU: no dysuria. 
+Skin: no rash.
+All other systems reviewed and negative.
+
+PE:
+Vitals: BP 163/94, HR 55, RR 15, T 97.8 F, SpO2 97% on room air.  
+HEENT: normocephalic, atraumatic. Lungs: crackles at bases.
+Abdomen: soft, nontender, nondistended, normal bowel sounds, no
+organomegaly. Extremities: 2+ pitting edema bilaterally. Skin: warm
+and dry.
+
+Assessment and Plan:
+Labs reviewed: Na 137, K 3.7, BUN 32, Cr 0.8, glucose 170, Hgb 13.7.
+1. Chronic kidney disease: stable, recheck labs in 4 weeks.
+2. CKD - counseled on diet and exercise. Recheck basic metabolic
+panel in two weeks.
+Follow up in 4 weeks.
+Total time spent on the date of the encounter was 35 minutes,
+including record review and counseling.

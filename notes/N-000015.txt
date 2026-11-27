@@ -1,0 +1,60 @@
+Note ID: N-000015
+Patient Name: Ulrich Marchetti
+MRN: 57263023
+DOB: 02/08/1975
+SSN: 914-23-7020
+Phone: 724.555.0181
+Email: umarchetti79@example.com
+Date format: DD/MM/YYYY
+Date of Service: 29/01/2026
+
+Reason for Visit: Annual physical
+
+HPI:
+50 yo M here for a scheduled visit. Diet reviewed in detail, including sodium
+intake, portion sizes, and late evening snacking. Was evaluated at an outside
+urgent care clinic earlier this week and brings paperwork from that visit.
+Denies SOB, fever, or chest pain. Sleep has been fragmented, averaging five
+to six hours per night, with occasional daytime fatigue. Home BP readings in
+the 130s. Paternal grandfather with HTN. Reports intermittent symptoms over
+the past several weeks, worse in the evenings and partially relieved by rest.
+copd exacerbation. Mother with possible breast carcinoma. Reports good
+adherence to medications. Symptoms started 6 days ago. Notes reduced exercise
+tolerance compared with last year and now stops to rest after one flight of
+stairs. Ambulating without SOB. Has questions about refills and would like
+all prescriptions sent to the mail order pharmacy. Accompanied by spouse.
+
+  ALLERGIES
+Penicillin (rash).
+
+Social History: Lives with daughter. Denies illicit drug use. Current tobacco
+use, 4 cigarettes per day. Works as a nurse.
+
+REVIEW OF SYSTEMS
+Constitutional: no weight loss.
+Respiratory: no cough, no SOB.
+Cardiovascular: denies chest pain.
+GI: no nausea or vomiting.
+Skin: no rash.
+All other systems reviewed and negative.
+
+PHYSICAL EXAMINATION
+Vitals: BP 120/86, HR 64, RR 13, T 98.0 F, SpO2 90% on room air.
+General: alert, in no acute distress, sitting comfortably in the exam chair.
+HEENT: normocephalic, atraumatic. Lungs: clear to auscultation bilaterally.
+Heart: irregularly irregular rhythm. Abdomen: soft, nontender, nondistended,
+normal bowel sounds, no organomegaly. Neuro: alert and oriented x3, no focal
+deficits.
+A/P:
+Labs reviewed: Na 145, K 3.5, BUN 16, Cr 2.3, glucose 218, Hgb 9.7.
+1. s/p pulmonary embolus in 2006.
+2. New diagnosis of major depressive disorder. Recheck basic metabolic panel
+in two weeks.
+3. Type 1 diabetes - continue current regimen. Recheck basic metabolic panel
+in two weeks.
+4. CKD: stable, recheck labs in 2 weeks. Discussed risks and benefits of
+treatment options.
+5. MDD on sertraline. Continue current dose and reassess at next visit.
+Plan discussed with the patient, who agrees with the approach and verbalized
+understanding of next steps.
+Plan: f/u hypothyroidism

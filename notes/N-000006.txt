@@ -1,0 +1,51 @@
+Note ID: N-000006
+Patient Name: Thaddeus U. Moretti
+MRN: 51326918
+DOB: 07/08/1964
+SSN: 968-92-2934
+Phone: 525.555.0156
+Email: thaddeus.moretti@example.com
+Date format: DD/MM/YYYY
+Date of Service: 02/02/2026
+
+Reason for Visit
+Annual physical
+
+History of Present Illness:
+61-year-old man with OA, reactive airway disease, and diabetes mellitus
+here for follow-up. Last seen in clinic 5 weeks ago. Checks home blood
+sugars daily. No worsening of heart failure. Reports intermittent
+symptoms over the past several weeks, worse in the evenings and
+partially relieved by rest. No cough but has LBP. Status post MI (2016).
+Coughing at night. Home BP readings in the 130s. Identity verified with
+SSN 968922934 and DOB 07/08/1964; LBP reviewed. Diet reviewed in detail,
+including sodium intake, portion sizes, and late evening snacking. Has
+been keeping a written log of home readings, which was reviewed together
+during the visit today. Mother with possible breast carcinoma. Sleep has
+been fragmented, averaging five to six hours per night, with occasional
+daytime fatigue. a-fib on apixaban.
+
+PSH:
+Hernia repair (2002).
+Cholecystectomy (2002).
+
+
+SOCIAL HISTORY
+Denies tobacco use. Lives alone. Retired chef.
+
+ROS: Constitutional: no weight loss. Respiratory: no cough, no SOB.
+Cardiovascular: negative. GI: no nausea or vomiting. GU: no dysuria.
+
+Physical Exam: Vitals: BP 159/91, HR 110, RR 24, T 99.1 F, SpO2 93% on room air.
+General: alert, in no acute distress, sitting comfortably in the exam
+chair. Lungs: scattered wheezes. Heart: irregularly irregular rhythm.
+Abdomen: soft, nontender, nondistended, normal bowel sounds, no
+organomegaly. Extremities: no edema. Neuro: alert and oriented x3, no
+focal deficits. Skin: warm and dry.
+
+Assessment/Plan: 
+1. MORETTI seen on 2/2/2026 for IDA follow-up.
+2. Type 1 diabetes mellitus on insulin pump. Order placed for repeat
+imaging in six weeks.  
+3. IDA: stable, recheck labs in 5 weeks. Recheck basic metabolic panel
+in two weeks.

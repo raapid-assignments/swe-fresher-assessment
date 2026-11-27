@@ -1,0 +1,60 @@
+Note ID: N-000009
+Patient Name: Corinne Szabo
+MRN: 35801379
+DOB: 07/10/1933
+SSN: 905-55-5721
+Phone: 261-555-0162
+Email: corinne.szabo@example.com
+Date format: MM/DD/YYYY
+Date of Service: 08/01/2025
+
+CC: Medication refill
+
+Hx of Present Illness
+92-year-old woman with osteoarthritis, CHF, and LBP here for follow-up.
+Symptoms started 6 days ago. r/o AKI. Walks the dog twice daily for
+about twenty minutes and is able to complete household chores. Denies
+chest pain. Has OA. Mother with possible colon cancer. Medication list
+reconciled with the pharmacy record, with no missed doses reported over
+the past month. Afib with RVR. Concern for pulmonary embolism. Weight is
+up four pounds since the last visit, attributed to the holidays and less
+walking. Mother had breast cancer. Patient with breast cancer on
+letrozole. Sleeping well. Last seen in clinic 2 weeks ago. Reports
+intermittent symptoms over the past several weeks, worse in the evenings
+and partially relieved by rest. Was evaluated at an outside urgent care
+clinic earlier this week and brings paperwork from that visit.
+
+PAST MEDICAL HISTORY:
+Atrial fibrillation and DJD.
+
+Medications: sertraline 50 mg daily, apixaban 5 mg BID, losartan 50 mg
+daily, aspirin 81 mg daily, insulin glargine 20 units nightly.
+
+ALLERGIES: Penicillin (rash).
+FAMILY HISTORY:
+Sister - asthma.
+
+Social History:
+Denies tobacco use. Lives alone. Works as a carpenter. Drinks alcohol
+socially. Retired pharmacist.
+
+PE: 
+Vitals: BP 105/92, HR 65, RR 20, T 98.1 F, SpO2 97% on room air.
+HEENT: normocephalic, atraumatic. Lungs: crackles at bases. Heart:
+regular rate and rhythm, no murmurs. Abdomen: soft, nontender,
+nondistended, normal bowel sounds, no organomegaly. Neuro: alert and
+oriented x3, no focal deficits. Skin: warm and dry.
+
+Plan:
+Labs reviewed: Na 141, K 3.6, BUN 31, Cr 2.0, glucose 223, Hgb 12.8.
+1. CXR negative for PNA. Discussed risks and benefits of treatment
+options.
+2. T1DM - counseled on diet and exercise. Continue current dose and
+reassess at next visit.
+3. As noted in HPI: stable dyslipidemia. Discussed risks and benefits of
+treatment options.
+Return precautions reviewed.
+Plan discussed with the patient, who agrees with the approach and
+verbalized understanding of next steps. Patient was given written
+instructions and a printed medication list before leaving the clinic
+today.	

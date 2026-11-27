@@ -1,0 +1,63 @@
+Note ID: N-000011
+Patient Name: Kasimir C. Raghunathan
+MRN: 44028432
+DOB: 19/03/1938
+SSN: 921-51-5121
+Phone: (462) 555-0173
+Email: kraghunathan43@example.com
+Date format: DD/MM/YYYY
+Date of Service: 18/02/2026
+
+Chief Complaint
+Fever x 2 days
+
+HISTORY OF PRESENT ILLNESS
+87-year-old man with a fib, osteoarthritis, and epilepsy here for
+follow-up. Appetite is normal, with no recent changes in taste or
+swallowing. Diet reviewed in detail, including sodium intake, portion
+sizes, and late evening snacking. Mother had breast cancer. Patient with
+breast cancer on letrozole. Was evaluated at an outside urgent care clinic
+earlier this week and brings paperwork from that visit.
+
+Sleep has been fragmented, averaging five to six hours per night, with
+occasional daytime fatigue. Walks the dog twice daily for about twenty
+minutes and is able to complete household chores. Home BP readings in the
+130s. Accompanied by spouse. OSA noted on prior visits. Reports
+intermittent symptoms over the past several weeks, worse in the evenings
+and partially relieved by rest. Checks home blood sugars daily.
+
+	Medical History: DM2, migraines, and osteoarthritis.
+
+
+Meds: amlodipine 5 mg daily, metoprolol succinate 25 mg daily, sumatriptan
+50 mg PRN, losartan 50 mg daily, albuterol inhaler PRN, atorvastatin 40 mg
+nightly.
+
+
+Allergies: Penicillin (rash).
+Family History: No colon cancer in the family.
+Sister - depression.
+
+Social Hx: Lives with spouse. Denies illicit drug use. Never smoker.
+
+PHYSICAL EXAMINATION
+Vitals: BP 137/86, HR 77, RR 23, T 99.7 F, SpO2 97% on room air.
+HEENT: normocephalic, atraumatic. Lungs: clear to auscultation bilaterally.
+Heart: regular rate and rhythm, no murmurs. Abdomen: soft, nontender,
+nondistended, normal bowel sounds, no organomegaly. Extremities: 2+ pitting
+edema bilaterally. Skin: warm and dry.
+
+ASSESSMENT & PLAN
+Labs reviewed: Na 132, K 4.8, BUN 38, Cr 0.7, glucose 118, Hgb 14.0.
+1. As noted in HPI: stable HLD. Continue current dose and reassess at next
+visit.
+2. Anxiety: stable, recheck labs in 4 weeks.
+3. Coronary artery disease - continue current regimen. Continue current
+dose and reassess at next visit.
+4. Cr 2.1, c/w AKI. Will coordinate with primary care for follow-up.
+5. T1DM - counseled on diet and exercise. Order placed for repeat imaging
+in six weeks.
+Follow up in 3 weeks.
+Plan discussed with the patient, who agrees with the approach and
+verbalized understanding of next steps. 
+Plan: f/u low back pain

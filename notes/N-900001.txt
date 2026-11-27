@@ -1,0 +1,53 @@
+Note ID: N-900001
+Patient Name: Corisande V. Ashcombe
+MRN: 73019482
+DOB: 05/09/1961
+SSN: 931-27-4410
+Phone: (415) 555-0117
+Email: corisande.ashcombe@example.com
+Date format: DD/MM/YYYY
+Date of Service: 07/10/2026
+
+Telehealth visit for HTN follow-up.
+
+Reason for Visit: chest discomfort x 2 days
+
+Hx of Present Illness: 65 yo F with CAD and
+high blood pressure reports exertional chest discomfort.
+Denies fever, cough, or SOB. No change in
+diabetes. Possible pneumonia on outside CXR.
+Family history of colon cancer, colonoscopy due.
+Seen Nov 3 for COPD follow-up. Ms. Ashcombe can be
+reached at 415.555.0117 about her HLD labs.
+Has been keeping a written log of home readings, which was reviewed together during
+the visit today. Walks the dog twice daily for about twenty minutes.
+
+PMHx - HTN, HLD, h/o DVT.
+As noted in HPI: stable CAD.
+
+PSHx: Hx of appendicitis as a child, s/p appendectomy.
+
+Current Medications
+- aspirin 81 mg daily
+- atorvastatin 40 mg nightly
+- metformin 500 mg BID
+
+Drug Allergies: NKDA
+
+Family Hx: Father with stroke and colon cancer.
+Negative for breast cancer.
+
+Social Hx: Lives with spouse. Former tobacco use, quit 2010.
+
+Review of Systems: positive for chest discomfort; denies fever
+and cough.
+
+Exam: BP 148/90, HR 76, T 98.4 F. Patient is afebrile. Lungs clear.
+
+Impression and Plan:
+1. Chest pain, r/o MI - troponins, ECG.
+2. Stable CHF.
+3. DM2/HLD - continue metformin and statin.
+Follow up in 2 weeks.
+Plan discussed with the patient, who agrees with the approach and verbalized
+understanding of next steps.

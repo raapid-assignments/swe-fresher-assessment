@@ -1,0 +1,67 @@
+Note ID: N-000022
+Patient Name: Xavier R. Abernethy
+MRN: 40680406
+DOB: 11/05/1947
+SSN: 950-13-9869
+Phone: (939) 555-0189
+Email: xabernethy29@example.com
+Date format: MM/DD/YYYY
+Date of Service: 07/09/2026
+
+Reason for Visit:
+SOB
+
+HPI: 78 yo M with DM2 and DJD presents with cough. Has questions about
+refills and would like all prescriptions sent to the mail order
+pharmacy. Dx: HTN/HLD/DM2. Obstructive sleep apnea on CPAP. Diet
+reviewed in detail, including sodium intake, portion sizes, and late
+evening snacking. Denies chest discomfort, however reports SOB.
+Tolerating diet. Walks the dog twice daily for about twenty minutes and
+is able to complete household chores. Medication list reconciled with
+the pharmacy record, with no missed doses reported over the past month.
+Seen Nov 9 for DM2 follow-up. Checks home blood sugars daily. Weight is
+up four pounds since the last visit, attributed to the holidays and less
+walking.  
+
+PMH:
+Osteoarthritis and diabetes mellitus.
+
+
+Drug Allergies:
+NKDA
+
+FHx: Noncontributory.
+
+Social History:
+Denies tobacco use. Lives alone. Drinks alcohol socially. Denies illicit
+drug use. Retired plumber.
+
+REVIEW OF SYSTEMS
+Respiratory: positive for cough.	
+Cardiovascular: negative.
+GI: no nausea or vomiting.
+GU: no dysuria.
+
+Physical Exam:
+Vitals: BP 136/65, HR 97, RR 14, T 99.7 F, SpO2 98% on room air.
+General: alert, in no acute distress, sitting comfortably in the exam chair.
+HEENT: normocephalic, atraumatic.
+Lungs: scattered wheezes.
+Heart: irregularly irregular rhythm.
+Abdomen: soft, nontender, nondistended, normal bowel sounds, no organomegaly.
+Extremities: 2+ pitting edema bilaterally.
+Neuro: alert and oriented x3, no focal deficits.
+Skin: warm and dry.
+Febrile to 101.2 F overnight.
+
+
+Plan:
+1. Brother with DVT, screen for thrombophilia. Patient education
+provided and questions answered.
+2. Heart failure - counseled on diet and exercise. Patient education
+provided and questions answered.
+3. CXR negative for pneumonia. Will coordinate with primary care for
+follow-up.
+Medication reconciliation completed.
+Total time spent on the date of the encounter was 35 minutes, including
+record review and counseling.

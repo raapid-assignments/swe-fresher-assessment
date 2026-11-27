@@ -1,0 +1,50 @@
+Note ID: N-000007
+Patient Name: Fitzgerald Dunmore
+MRN: 64059396
+DOB: 05/14/1967
+SSN: 989-46-1759
+Phone: 784-555-0131
+Email: fitzgerald.dunmore@example.com
+Date format: MM/DD/YYYY
+Date of Service: 11/20/2026
+
+Reason for Visit:
+Annual physical
+
+HPI
+59 yo M here for a scheduled visit. Hx of appendicitis as a child.
+Last seen in clinic 3 weeks ago. Mother had breast cancer. Patient
+with breast cancer on letrozole. Sleeping well. Notes reduced exercise
+tolerance compared with last year and now stops to rest after one
+flight of stairs. Patient's mother accompanies the patient; patient
+has DJD. Nonetheless, dyslipidemia remains stable. Walks the dog twice
+daily for about twenty minutes and is able to complete household
+chores. No cough, shortness of breath, or chills. Accompanied by
+spouse. gastro-esophageal reflux disease (on PPI). Reports
+intermittent symptoms over the past several weeks, worse in the
+evenings and partially relieved by rest. Possible h/o transient
+ischemic attack. Reports good adherence to medications. Medication
+list reconciled with the pharmacy record, with no missed doses
+reported over the past month. Diet reviewed in detail, including
+sodium intake, portion sizes, and late evening snacking.
+
+Medical History:
+- Anaemia
+- Major depressive disorder
+- Chronic kidney disease
+
+Allergies: Penicillin (rash).
+
+Family Hx: Diabetes in both parents.
+Maternal grandmother with asthma.
+
+  Plan:
+Labs reviewed: Na 135, K 3.9, BUN 15, Cr 2.0, glucose 162, Hgb 12.7.
+1. DJD - counseled on diet and exercise. Order placed for repeat
+imaging in six weeks.
+2. Probable deep vein thrombosis.
+3. Seizure disorder: stable, recheck labs in 3 weeks. Discussed risks
+and benefits of treatment options.
+Return precautions reviewed.
+Total time spent on the date of the encounter was 35 minutes,
+including record review and counseling.

@@ -1,0 +1,63 @@
+Note ID: N-000010
+Patient Name: Kasimir K. Thursby
+MRN: 82178238
+DOB: 02/19/1956
+SSN: 900-04-5665
+Phone: (808) 555-0174
+Email: kthursby99@example.com
+Date format: MM/DD/YYYY
+Date of Service: 10/08/2026
+
+HISTORY OF PRESENT ILLNESS
+70 yo M here for routine follow-up of depression. Kasimir Thursby
+(MRN 82178238) seen today for type 2 diabetes. Accompanied by spouse.
+Sleep has been fragmented, averaging five to six hours per night,
+with occasional daytime fatigue. Sleeping well. Last seen in clinic 5
+weeks ago. Has been keeping a written log of home readings, which was
+reviewed together during the visit today. Denies chest discomfort,
+shortness of breath, fever, cough.
+
+Denies chest pain. Has high cholesterol. Medication list reconciled
+with the pharmacy record, with no missed doses reported over the past
+month. Has questions about refills and would like all prescriptions
+sent to the mail order pharmacy. Mr. Thursby reports DJD is stable.
+Weight is up four pounds since the last visit, attributed to the
+holidays and less walking.
+Past Medical History:
+- Heart failure
+- Anxiety
+- DJD
+- Pt w/ HTN, HLD, T2DM.
+- Hx: (COPD).
+
+Current Medications:
+sertraline 50 mg daily, lisinopril 10 mg daily, metformin 500 mg BID.
+
+Drug Allergies
+No known drug allergies.
+
+
+SOCIAL HISTORY
+Current tobacco use, 2 cigarettes per day. Lives with daughter.
+Denies illicit drug use.
+
+
+PE
+Vitals: BP 123/60, HR 101, RR 22, T 100.9 F, SpO2 93% on room air.
+General: alert, in no acute distress, sitting comfortably in the exam
+chair. HEENT: normocephalic, atraumatic. Heart: irregularly irregular
+rhythm. Abdomen: soft, nontender, nondistended, normal bowel sounds,
+no organomegaly. Extremities: 2+ pitting edema bilaterally. Neuro:
+alert and oriented x3, no focal deficits. Skin: warm and dry.	
+
+Assessment:
+Labs reviewed: Na 142, K 5.1, BUN 10, Cr 2.4, glucose 235, Hgb 13.8.
+1. DJD - counseled on diet and exercise. Recheck basic metabolic
+panel in two weeks.
+2. As noted in HPI: stable acid reflux.
+3. Status post deep venous thrombosis (2010). Continue current dose
+and reassess at next visit.
+4. Coronary artery disease: stable, recheck labs in 5 weeks. Patient
+education provided and questions answered.
+5. Epilepsy - continue current regimen. Continue current dose and
+reassess at next visit.

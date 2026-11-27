@@ -1,0 +1,65 @@
+Note ID: N-000018
+Patient Name: Ximena Z. Yardley
+MRN: 19932178
+DOB: 02/17/2002
+SSN: 929-84-0084
+Phone: (775) 555-0177
+Email: ximena.yardley@example.com
+Date format: MM/DD/YYYY
+Date of Service: 09/18/2025
+
+Chief Complaint -
+Medication refill
+
+HPI: 23-year-old woman with HLD, major depressive disorder, and type
+1 diabetes here for follow-up. Has questions about refills and would
+like all prescriptions sent to the mail order pharmacy. Reports
+intermittent symptoms over the past several weeks, worse in the
+evenings and partially relieved by rest. UTI cannot be excluded.
+Tolerating diet. Medication list reconciled with the pharmacy record,
+with no missed doses reported over the past month. Ambulating without
+chest pain. Was evaluated at an outside urgent care clinic earlier
+this week and brings paperwork from that visit. S/P CVA with residual
+weakness. Last seen in clinic 2 weeks ago. Symptoms started 2 days
+ago. Weight is up four pounds since the last visit, attributed to the
+holidays and less walking. Prior myocardial infarction.
+
+PAST MEDICAL HISTORY:
+- Migraines
+- Underactive thyroid
+	Allergies: Codeine (nausea).
+
+FAMILY HISTORY
+Sister - coronary artery disease.
+Maternal grandmother with type 2 diabetes.
+
+SOCIAL HISTORY: Lives with spouse. Works as a bus driver. Former
+tobacco use, quit 2007. Drinks alcohol socially. 
+
+REVIEW OF SYSTEMS
+Constitutional: no weight loss.
+Respiratory: no cough, no SOB.
+Cardiovascular: denies chest pain.
+GI: no nausea or vomiting.
+GU: no dysuria.
+
+Physical Exam:
+Vitals: BP 152/67, HR 68, RR 18, T 100.4 F, SpO2 88% on room air.
+General: well-appearing, conversant, and cooperative with the
+examination. HEENT: normocephalic, atraumatic. Lungs: scattered
+wheezes. Heart: irregularly irregular rhythm. Abdomen: soft,
+nontender, nondistended, normal bowel sounds, no organomegaly.
+Extremities: no edema. Skin: warm and dry.
+
+Plan:
+1. Anaemia - continue current regimen. Patient education provided and
+questions answered.
+2. Afib with RVR. Continue current dose and reassess at next visit.
+3. Asthma - counseled on diet and exercise.
+4. Congestive heart failure with reduced EF. Continue current dose
+and reassess at next visit.
+5. See ROS: fever reviewed. Patient education provided and questions
+answered.
+Medication reconciliation completed.
+Plan discussed with the patient, who agrees with the approach and
+verbalized understanding of next steps.

@@ -1,0 +1,55 @@
+Note ID: N-000005
+Patient Name: Thomasina Hollis
+MRN: 12078133
+DOB: 26/01/1996
+SSN: 978-22-6375
+Phone: 796-555-0187
+Email: thomasina.hollis@example.com
+Date format: DD/MM/YYYY
+Date of Service: 17/06/2025
+
+Hx of Present Illness: 29 yo F with anxiety disorder and diabetes
+presents with shortness of breath. Medication list reconciled with the
+pharmacy record, with no missed doses reported over the past month. Has
+been keeping a written log of home readings, which was reviewed together
+during the visit today. Was evaluated at an outside urgent care clinic
+earlier this week and brings paperwork from that visit. Checks home blood
+sugars daily. Appetite is normal, with no recent changes in taste or
+swallowing. Reports intermittent symptoms over the past several weeks,
+worse in the evenings and partially relieved by rest. Seen Nov 14 for
+COPD follow-up. Accompanied by spouse. Patient's mother accompanies the
+patient; patient has T2DM. Congestive heart failure with reduced EF.
+PAST MEDICAL HISTORY:
+- HLD
+- LBP 
+- Sleep apnea
+
+Surgical History
+Appendectomy (2005).
+Hernia repair (1999).
+
+Drug Allergies: NKDA
+
+FAMILY HISTORY: Noncontributory.
+
+
+Review of Systems:
+Respiratory: positive for cough. GI: no nausea or vomiting. GU: no
+dysuria. Skin: no rash.
+
+Exam: Vitals: BP 167/69, HR 99, RR 24, T 97.2 F, SpO2 100% on room air.
+HEENT: normocephalic, atraumatic. Lungs: clear to auscultation
+bilaterally. Heart: regular rate and rhythm, no murmurs. Extremities: 2+
+pitting edema bilaterally. Skin: warm and dry.
+
+
+A/P:
+1. Sleep apnea - counseled on diet and exercise. Order placed for repeat
+imaging in six weeks.
+2. Heart failure: stable, recheck labs in 2 weeks. Order placed for
+repeat imaging in six weeks.
+3. copd exacerbation. Discussed risks and benefits of treatment options.
+Plan discussed with the patient, who agrees with the approach and
+verbalized understanding of next steps. Patient was given written
+instructions and a printed medication list before leaving the clinic
+today.

@@ -1,0 +1,65 @@
+Note ID: N-000017
+Patient Name: Thaddeus G. Thursby
+MRN: 94180899
+DOB: 08/02/1989
+SSN: 900-71-7548
+Phone: 350.555.0182
+Email: thaddeus.thursby@example.com
+Date format: DD/MM/YYYY
+Date of Service: 27/05/2026
+
+CC: Shortness of breath x 6 days
+Hx of Present Illness
+37 yo M here for routine follow-up of atrial fibrillation.
+Accompanied by spouse. Sleeping well. Diet reviewed in detail,
+including sodium intake, portion sizes, and late evening snacking.
+Known type 2
+diabetes on metformin.
+
+Notes reduced exercise tolerance compared with last year and now
+stops to rest after one flight of stairs. Weight is up four pounds
+since the last visit, attributed to the holidays and less walking.
+Walks the dog twice daily for about twenty minutes and is able to
+complete household chores. h/o MI. r/o MI today. Type 2 diabetes
+mellitus, diet controlled. Tolerating diet. Reports good adherence
+to medications. Nonetheless, anemia remains stable.
+	Past Medical History:
+- Migraines
+- Asthma
+- As noted in HPI: stable DJD.
+
+Meds:
+insulin glargine 20 units nightly, metformin 500 mg BID, omeprazole
+20 mg daily, albuterol inhaler PRN.
+
+Family History: Noncontributory.
+
+SH:
+Lives alone. Drinks alcohol socially. Current tobacco use, 3
+cigarettes per day. Works as a teacher. Retired chef.
+
+Review of Systems: Respiratory: positive for cough.
+Cardiovascular: negative.
+GU: no dysuria.
+All other systems reviewed and negative.
+
+
+PE: 
+Vitals: BP 138/69, HR 87, RR 13, T 99.8 F, SpO2 93% on room air.
+General: alert, in no acute distress, sitting comfortably in the
+exam chair. HEENT: normocephalic, atraumatic. Lungs: clear to
+auscultation bilaterally. Abdomen: soft, nontender, nondistended,
+normal bowel sounds, no organomegaly. Extremities: no edema. Skin:
+warm and dry.
+
+Impression and Plan:
+Labs reviewed: Na 145, K 4.6, BUN 23, Cr 1.6, glucose 114, Hgb 12.3. 
+1. DJD: stable, recheck labs in 6 weeks. Patient education provided
+and questions answered.
+2. OA - counseled on diet and exercise. Recheck basic metabolic
+panel in two weeks.
+Medication reconciliation completed.
+Total time spent on the date of the encounter was 35 minutes,
+including record review and counseling. Patient was given written
+instructions and a printed medication list before leaving the clinic
+today.

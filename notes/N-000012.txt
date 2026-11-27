@@ -1,0 +1,49 @@
+Note ID: N-000012
+Patient Name: Ulrich X. Varnell
+MRN: 28553133
+DOB: 22/06/1975
+SSN: 901-07-9979
+Phone: 240-555-0107
+Email: uvarnell44@example.com
+Date format: DD/MM/YYYY
+Date of Service: 12/11/2025
+
+History of Present Illness: 50 yo M here for routine follow-up of epilepsy.
+Sleep has been fragmented, averaging five to six hours per night, with
+occasional daytime fatigue. Reports intermittent symptoms over the past
+several weeks, worse in the evenings and partially relieved by rest.
+Hypertension, well controlled. Sleeping well. Patient and family know about
+the a fib diagnosis. Home BP readings in the 130s. Appetite is normal, with no
+recent changes in taste or swallowing. Type 2 diabetes mellitus, diet
+controlled. Notes reduced exercise tolerance compared with last year and now
+stops to rest after one flight of stairs. Has questions about refills and
+would like all prescriptions sent to the mail order pharmacy. Possible h/o
+DVT. Diet reviewed in detail, including sodium intake, portion sizes, and late
+evening snacking. Medication list reconciled with the pharmacy record, with no
+missed doses reported over the past month. MI ruled out by serial troponins.
+Prior sepsis. Reports good adherence to medications.
+
+  PMHx
+Hyperlipidemia, LBP, and T1DM.
+
+Allergies: Penicillin (rash).
+
+
+FH: Maternal grandmother with colon cancer.
+
+SH:
+Lives with spouse. Current tobacco use, 5 cigarettes per day. Denies illicit
+drug use.
+
+REVIEW OF SYSTEMS	
+Constitutional: no weight loss. GI: no nausea or vomiting. Skin: no rash. All
+other systems reviewed and negative.
+
+A/P
+1. T2DM - counseled on diet and exercise. Order placed for repeat imaging in
+six weeks.
+2. Migraines - continue current regimen. Continue current dose and reassess at
+next visit.
+Return precautions reviewed.
+Plan discussed with the patient, who agrees with the approach and verbalized
+understanding of next steps.

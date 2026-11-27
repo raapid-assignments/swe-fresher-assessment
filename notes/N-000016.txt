@@ -1,0 +1,51 @@
+Note ID: N-000016
+Patient Name: Rosalind I. Kenward
+MRN: 49077094
+DOB: 04/29/1988
+SSN: 986-49-9451
+Phone: (785) 555-0155
+Email: rosalind.kenward@example.com
+Date format: MM/DD/YYYY
+Date of Service: 06/18/2025
+
+CHIEF COMPLAINT
+Follow-up of T2DM
+
+HISTORY OF PRESENT ILLNESS
+37 yo F here for routine follow-up of diabetes mellitus. Reports good
+adherence to medications. Sleeping well. Notes reduced exercise tolerance
+compared with last year and now stops to rest after one flight of stairs.
+Started on a DMARD. Patient denies
+SOB. Denies chest discomfort, although acid reflux remains poorly
+controlled. Has been keeping a written log of home readings, which was
+reviewed together during the visit today. No cough, SOB, or chills. Walks
+the dog twice daily for about twenty minutes and is able to complete
+household chores.
+
+Symptoms started 2 days ago. Denies
+fever. Diet reviewed in detail, including sodium intake, portion sizes, and
+late evening snacking. Possible h/o TIA.
+
+PMHx: T2DM and obesity.
+
+
+ROS
+Respiratory: no cough, no SOB.
+Cardiovascular: denies chest pain.
+GU: no dysuria.
+  Exam: Vitals: BP 170/92, HR 82, RR 24, T 99.4 F, SpO2 93% on room air.
+General: alert, in no acute distress, sitting comfortably in the exam chair.
+Heart: regular rate and rhythm, no murmurs.
+Abdomen: soft, nontender, nondistended, normal bowel sounds, no organomegaly.
+Extremities: no edema.
+Neuro: alert and oriented x3, no focal deficits.
+
+Assessment
+Labs reviewed: Na 143, K 4.7, BUN 23, Cr 2.0, glucose 103, Hgb 15.1.
+1. gastro-esophageal reflux disease (on PPI). Order placed for repeat
+imaging in six weeks.
+2. ?pneumonia on CXR.
+3. Dyslipidemia: stable, recheck labs in 2 weeks. Patient education
+provided and questions answered.
+Total time spent on the date of the encounter was 35 minutes, including
+record review and counseling.

@@ -1,0 +1,61 @@
+Note ID: N-000008
+Patient Name: Noemi Pendry
+MRN: 99010537
+DOB: 17/07/1960
+SSN: 973-83-2859
+Phone: 975-555-0132
+Email: noemi.pendry@example.com
+Date format: DD/MM/YYYY
+Date of Service: 21/02/2026
+
+CHIEF COMPLAINT
+Medication refill	
+
+
+hpi - 65 yo F here for a scheduled visit. Denies cough; reports chest
+discomfort. Lower extremities free of deep vein thrombosis on duplex.
+Denies SOB, fever, or cough. htn controlled on lisinopril. Home BP
+readings in the 130s. Was evaluated at an outside urgent care clinic
+earlier this week and brings paperwork from that visit. Has questions
+about refills and would like all prescriptions sent to the mail order
+pharmacy. Denies SOB, however reports chest pain. Not only obesity but
+also sleep apnea. Medication list reconciled with the pharmacy record,
+with no missed doses reported over the past month. Sleeping well.
+Accompanied by spouse. Sleep has been fragmented, averaging five to
+six hours per night, with occasional daytime fatigue. Tolerating diet.
+Weight is up four pounds since the last visit, attributed to the
+holidays and less walking.
+Past Medical History:
+- OSA
+- MDD
+- CHF
+- Type 2 diabetes mellitus, diet controlled.
+
+PSHx: Appendectomy (2009).  
+Tonsillectomy as a child.
+
+MEDICATIONS:
+apixaban 5 mg BID, insulin glargine 20 units nightly, sertraline 50 mg
+daily.	
+
+FHx: Noncontributory.
+Social History - Lives alone. Denies tobacco use. Retired nurse.	
+
+PHYSICAL EXAMINATION
+Vitals: BP 128/90, HR 110, RR 19, T 97.9 F, SpO2 99% on room air.
+General: well-appearing, conversant, and cooperative with the examination.
+Lungs: crackles at bases.
+Heart: irregularly irregular rhythm.
+Abdomen: soft, nontender, nondistended, normal bowel sounds, no organomegaly.
+Neuro: alert and oriented x3, no focal deficits.
+Skin: warm and dry.
+
+
+Assessment and Plan
+1. Diabetes - continue current regimen. Patient education provided and
+questions answered.
+2. COPD - counseled on diet and exercise. Will coordinate with primary
+care for follow-up.
+Patient was given written instructions and a printed medication list
+before leaving the clinic today.
+Plan: f/u hypertension
